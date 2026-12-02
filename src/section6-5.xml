@@ -178,19 +178,7 @@
       </task>
     </exploration>
 
-	<objectives>
-<!-- <title>Videos</title> -->
-<ul>
-	        <li>
-            <p>
-                <url href="https://youtu.be/e2zQ90x5XxI?si=KQaVCwEUyqNtoUqx" visual="Linear Regression (13:24)"/>
-            </p>
-        </li>
-        <li>
-            <p><url href="https://youtu.be/j-1Gq5yzOds?si=RjGIOjG3N9Lt8mNM" visual="Least-Squares Approximation (13:24)"/></p>
-        </li>
-	</ul>
-</objectives>
+	
 
   </introduction>
 
@@ -1867,6 +1855,44 @@ plot_model(xhat, data)
 	
 
   </subsection>
+
+<objectives>
+<!-- <title>Videos</title> -->
+<ul>
+	    <li>
+            <p>
+                <url href="https://mediaspace.minnstate.edu/media/6.5+The+Least+Squares+Problem+-+Buske+-+Linear+Algebra/1_3a6pl8bh" visual="The Least Squares Problem (2:17)"/>
+            </p>
+        </li>
+
+		<li>
+            <p>
+                <url href="https://mediaspace.minnstate.edu/media/Preview+Activity+6.5.1+-+Buske+-+Linear+Algebra/1_mmc9fpmg" visual="Preview Activity 6.5.1 (10:11)"/>
+            </p>
+        </li>
+
+		<li>
+            <p>
+                <url href="https://mediaspace.minnstate.edu/media/Activity+6.5.2+-+Buske+-+Linear+Algebra/1_0hobdaf7" visual="Activity 6.5.2 (14:08)"/>
+            </p>
+        </li>
+
+		<li>
+            <p>
+                <url href="https://mediaspace.minnstate.edu/media/6.5+The+Normal+Equation+-+Buske+-+Linear+Algebra/1_17s6ohpx" visual="The Normal Equation (10:14)"/>
+            </p>
+        </li>
+
+	        <li>
+            <p>
+                <url href="https://youtu.be/e2zQ90x5XxI?si=KQaVCwEUyqNtoUqx" visual="Linear Regression (13:24)"/>
+            </p>
+        </li>
+        <li>
+            <p><url href="https://youtu.be/j-1Gq5yzOds?si=RjGIOjG3N9Lt8mNM" visual="Least-Squares Approximation (13:24)"/></p>
+        </li>
+	</ul>
+</objectives>
 
   <subsection>
     <title> Summary </title>

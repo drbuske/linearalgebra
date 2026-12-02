@@ -13,13 +13,13 @@
       ref="prop-proj-formula">Projection Formula</xref>
       tells us that the orthogonal projection
       of a vector <m>\bvec</m> onto <m>W</m> is
-      <me>
+      <md>
 	\bhat =
 	\frac{\bvec\cdot\wvec_1}{\wvec_1\cdot\wvec_1}~\wvec_1 + 
 	\frac{\bvec\cdot\wvec_2}{\wvec_2\cdot\wvec_2}~\wvec_2 +
 	\cdots + 
 	\frac{\bvec\cdot\wvec_n}{\wvec_n\cdot\wvec_n}~\wvec_n\text{.}
-      </me>
+      </md>
       An orthonormal basis <m>\uvec_1,\uvec_2,\ldots,\uvec_n</m>
       is even more convenient:  after forming the matrix
       <m>Q=\begin{bmatrix} \uvec_1 \amp \uvec_2 \amp \ldots \amp
